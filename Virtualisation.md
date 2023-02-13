@@ -14,7 +14,7 @@ Note : Si l'installation s'est déroulée correctement, une page contenant l'url
 
 ## Installation des machines CentOS 
 
-## Tâches techniques : 
+## Tâches techniques (L1) : 
 
 * Installation de VMWare EXSi dans une machine virtuelle
 * Lancement de deux machines CentOS à partir de l'hyperviseur
