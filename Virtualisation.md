@@ -22,22 +22,31 @@ Note : la version 8 de VMWare EXSi est utilisée
 ![Connected](https://user-images.githubusercontent.com/71380301/218413800-054111a8-df82-4d32-8d94-cd25b79a3405.png)
 
 3. Avant d'installer les machines, il est nécessaire de se rendre sur le switch virtuel afin de configurer les vlans
-Note : par défaut, il existe déjà deux ports virtuels qui ne seront pas utilisés. A la place, ils vont être créer à la main
+Note : par défaut, il existe déjà deux ports virtuels qui ne seront pas utilisés. A la place, ils vont être créer manuellement.
 
 ![MiseEnReseau](https://user-images.githubusercontent.com/71380301/218414994-0bd3be3e-17a9-417e-b238-ef0739d04a38.png)
 ![VLAN1](https://user-images.githubusercontent.com/71380301/218415553-7241ad0f-dad2-4df0-9dae-9425f381f5b9.png)
 ![VLANFull](https://user-images.githubusercontent.com/71380301/218415558-2cc45366-e995-4adc-8821-2caa892bf2a1.png)
 
-4. (Optionel) Si vous n'avez pas d'iso CentOS, vous pouvez vous rendre à l'adresse suivante [CentOS 7](https://www.centos.org/download/): ou directement télécharger l'ISO : [Direct Download](http://mirror.plusserver.com/centos/7.9.2009/isos/x86_64/CentOS-7-x86_64-Everything-2207-02.iso)
+4. (Optionel) Si vous n'avez pas d'iso CentOS, vous pouvez vous rendre à l'adresse suivante [CentOS 7](https://www.centos.org/download/): ou directement télécharger l'ISO : [Direct Download](http://mirror.plusserver.com/centos/7.9.2009/isos/x86_64/CentOS-7-x86_64-Everything-2207-02.iso).
 
 5. Créer votre banque de données 
+
 ![1](https://user-images.githubusercontent.com/71380301/218426647-7b099e0b-2ea1-4da2-913f-6dffeb753fcc.png)
 
 ![2](https://user-images.githubusercontent.com/71380301/218426656-3cf43eaa-6a53-45a8-8938-164d5e299f4d.png)
+
 ![3](https://user-images.githubusercontent.com/71380301/218426659-9e078cd4-d1d4-4c41-9f9a-f767a638b045.png)
 
 ![4](https://user-images.githubusercontent.com/71380301/218426666-8095a358-8242-49a6-8465-e0403295011d.png)
+
 ![5](https://user-images.githubusercontent.com/71380301/218426675-cb4c948a-189b-45b0-92d3-3610232bad4a.png)
+
+Note : cette banque de données sera votre répertoire pour la création de vos VMs et l'importation de vos fichiers ISOs.
+
+6. Mettez votre iso CentOS 7 sur l'hyperviseur.
+
+![6](https://user-images.githubusercontent.com/71380301/218430230-24ab5da3-2697-41da-998a-f8a2cdb2376b.png)
 
 6. Rendez-vous sur l'onglet machine virtuelle de votre hyperviseur et démarrez la création d'une première machine.
 Note : cet étape est à répéter en fonction du nombre de machines que vous avez à installer
