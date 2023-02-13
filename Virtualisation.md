@@ -30,7 +30,16 @@ Note : par défaut, il existe déjà deux ports virtuels qui ne seront pas utili
 
 4. (Optionel) Si vous n'avez pas d'iso CentOS, vous pouvez vous rendre à l'adresse suivante [CentOS 7](https://www.centos.org/download/): ou directement télécharger l'ISO[Direct Download](http://mirror.plusserver.com/centos/7.9.2009/isos/x86_64/CentOS-7-x86_64-Everything-2207-02.iso)
 
-5. Rendez-vous sur l'onglet machine virtuelle de votre hyperviseur et démarrez la création d'une première machine.
+5. Créer votre banque de données 
+![1](https://user-images.githubusercontent.com/71380301/218426647-7b099e0b-2ea1-4da2-913f-6dffeb753fcc.png)
+
+![2](https://user-images.githubusercontent.com/71380301/218426656-3cf43eaa-6a53-45a8-8938-164d5e299f4d.png)
+![3](https://user-images.githubusercontent.com/71380301/218426659-9e078cd4-d1d4-4c41-9f9a-f767a638b045.png)
+
+![4](https://user-images.githubusercontent.com/71380301/218426666-8095a358-8242-49a6-8465-e0403295011d.png)
+![5](https://user-images.githubusercontent.com/71380301/218426675-cb4c948a-189b-45b0-92d3-3610232bad4a.png)
+
+6. Rendez-vous sur l'onglet machine virtuelle de votre hyperviseur et démarrez la création d'une première machine.
 Note : cet étape est à répéter en fonction du nombre de machines que vous avez à installer
 
 ![VM1](https://user-images.githubusercontent.com/71380301/218416698-e2615e2d-f138-4bce-8104-71390c7a855d.png)
