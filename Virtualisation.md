@@ -14,6 +14,31 @@ Note : Si l'installation s'est déroulée correctement, une page contenant l'url
 
 ## Installation des machines CentOS 
 
+1. Rendez-vous sur l'url du panneau d'administration de l'hyperviseur
+Note : la version 8 de VMWare EXSi est utilisée
+![Dashboardf](https://user-images.githubusercontent.com/71380301/218413143-94da00d9-d861-4d9a-8460-aab62b86c647.png)
+
+2.Connectez-vous avec l'utilisateur 'root' et le mot de passe que vous aviez dû insérer à l'installation. Vous devriez arriver normalement sur l'image qui suit.
+![Connected](https://user-images.githubusercontent.com/71380301/218413800-054111a8-df82-4d32-8d94-cd25b79a3405.png)
+
+3. Avant d'installer les machines, il est nécessaire de se rendre sur le switch virtuel afin de configurer les vlans
+Note : par défaut, il existe déjà deux ports virtuels qui ne seront pas utilisés. A la place, ils vont être créer à la main
+
+![MiseEnReseau](https://user-images.githubusercontent.com/71380301/218414994-0bd3be3e-17a9-417e-b238-ef0739d04a38.png)
+![VLAN1](https://user-images.githubusercontent.com/71380301/218415553-7241ad0f-dad2-4df0-9dae-9425f381f5b9.png)
+![VLANFull](https://user-images.githubusercontent.com/71380301/218415558-2cc45366-e995-4adc-8821-2caa892bf2a1.png)
+
+4. (Optionel) Si vous n'avez pas d'iso CentOS, vous pouvez vous rendre à l'adresse suivante [CentOS 7](https://www.centos.org/download/): ou directement télécharger l'ISO[Direct Download](http://mirror.plusserver.com/centos/7.9.2009/isos/x86_64/CentOS-7-x86_64-Everything-2207-02.iso)
+
+5. Rendez-vous sur l'onglet machine virtuelle de votre hyperviseur et démarrez la création d'une première machine.
+Note : cet étape est à répéter en fonction du nombre de machines que vous avez à installer
+
+![VM1](https://user-images.githubusercontent.com/71380301/218416698-e2615e2d-f138-4bce-8104-71390c7a855d.png)
+
+![Creation](https://user-images.githubusercontent.com/71380301/218416986-05ea5ed6-c67b-40bb-8876-19074fb21992.png)
+
+![NometCompat](https://user-images.githubusercontent.com/71380301/218416996-3deee1c2-a3b9-4a05-952c-06353f0d5d6f.png)
+
 ## Tâches techniques (L1) : 
 
 * Installation de VMWare EXSi dans une machine virtuelle
