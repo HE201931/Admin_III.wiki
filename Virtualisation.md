@@ -1,7 +1,5 @@
 # Labo 1 : Découverte
 
-La première étape à devoir réaliser avant d'entamer quoique ce soit est d'installer un hyperviseur (ici EXSi)
-
 ## Installation de l'hyperviseur
 
 1. Télécharger le fichier .iso sur [EXSi](https://customerconnect.vmware.com/fr/downloads/details?downloadGroup=ESXI70U3G&productId=974&rPId=94297)
