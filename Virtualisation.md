@@ -46,14 +46,19 @@ Note : cette banque de données sera votre répertoire pour la création de vos 
 
 ![6](https://user-images.githubusercontent.com/71380301/218430230-24ab5da3-2697-41da-998a-f8a2cdb2376b.png)
 
-6. Rendez-vous sur l'onglet machine virtuelle de votre hyperviseur et démarrez la création d'une première machine.
+7. Rendez-vous sur l'onglet machine virtuelle de votre hyperviseur et démarrez la création d'une première machine.
 Note : cet étape est à répéter en fonction du nombre de machines que vous avez à installer
 
-![VM1](https://user-images.githubusercontent.com/71380301/218416698-e2615e2d-f138-4bce-8104-71390c7a855d.png)
+![1](https://user-images.githubusercontent.com/71380301/218435891-f0484790-291c-42cd-bf5e-f4aad00e11a4.png)
 
-![Creation](https://user-images.githubusercontent.com/71380301/218416986-05ea5ed6-c67b-40bb-8876-19074fb21992.png)
+![2](https://user-images.githubusercontent.com/71380301/218435896-69dfa01a-d201-4721-9418-1bc352d110c7.png)
+![3](https://user-images.githubusercontent.com/71380301/218435904-52e3ad81-6577-40e5-965c-c9d74490c491.png)
+![4](https://user-images.githubusercontent.com/71380301/218435911-188924cf-747f-47ea-8f9c-cd707c6a0cd3.png)
+![6](https://user-images.githubusercontent.com/71380301/218435956-fc4183d3-6193-4145-a3fd-044961ab05cf.png)
+![7](https://user-images.githubusercontent.com/71380301/218435964-b51f70f3-83c5-49b7-b10c-78aa25860b40.png)
+![8](https://user-images.githubusercontent.com/71380301/218436008-41cb775d-4fab-490e-8d14-3802fa416d7d.png)
 
-![NometCompat](https://user-images.githubusercontent.com/71380301/218416996-3deee1c2-a3b9-4a05-952c-06353f0d5d6f.png)
+8. En raison de problèmes techniques liés à la virtualisation nestée (qui n'est jamais une bonne idée), les machines CentOS ne peuvent démarrer.
 
 ## Tâches techniques (L1) : 
 
