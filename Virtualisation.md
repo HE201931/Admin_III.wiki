@@ -28,7 +28,7 @@ Note : par défaut, il existe déjà deux ports virtuels qui ne seront pas utili
 ![VLAN1](https://user-images.githubusercontent.com/71380301/218415553-7241ad0f-dad2-4df0-9dae-9425f381f5b9.png)
 ![VLANFull](https://user-images.githubusercontent.com/71380301/218415558-2cc45366-e995-4adc-8821-2caa892bf2a1.png)
 
-4. (Optionel) Si vous n'avez pas d'iso CentOS, vous pouvez vous rendre à l'adresse suivante [CentOS 7](https://www.centos.org/download/): ou directement télécharger l'ISO[Direct Download](http://mirror.plusserver.com/centos/7.9.2009/isos/x86_64/CentOS-7-x86_64-Everything-2207-02.iso)
+4. (Optionel) Si vous n'avez pas d'iso CentOS, vous pouvez vous rendre à l'adresse suivante [CentOS 7](https://www.centos.org/download/): ou directement télécharger l'ISO : [Direct Download](http://mirror.plusserver.com/centos/7.9.2009/isos/x86_64/CentOS-7-x86_64-Everything-2207-02.iso)
 
 5. Créer votre banque de données 
 ![1](https://user-images.githubusercontent.com/71380301/218426647-7b099e0b-2ea1-4da2-913f-6dffeb753fcc.png)
