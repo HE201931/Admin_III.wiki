@@ -19,7 +19,7 @@ Note : la version 8 de VMWare EXSi est utilisée
 2.Connectez-vous avec l'utilisateur 'root' et le mot de passe que vous aviez dû insérer à l'installation. Vous devriez arriver normalement sur l'image qui suit.
 ![Connected](https://user-images.githubusercontent.com/71380301/218413800-054111a8-df82-4d32-8d94-cd25b79a3405.png)
 
-3. Avant d'installer les machines, il est nécessaire de se rendre sur le switch virtuel afin de configurer les vlans
+3. Avant d'installer les machines, il est nécessaire de se rendre sur le switch virtuel afin de configurer les vlans.
 Note : par défaut, il existe déjà deux ports virtuels qui ne seront pas utilisés. A la place, ils vont être créer manuellement.
 
 ![MiseEnReseau](https://user-images.githubusercontent.com/71380301/218414994-0bd3be3e-17a9-417e-b238-ef0739d04a38.png)
@@ -28,7 +28,7 @@ Note : par défaut, il existe déjà deux ports virtuels qui ne seront pas utili
 
 4. (Optionel) Si vous n'avez pas d'iso CentOS, vous pouvez vous rendre à l'adresse suivante [CentOS 7](https://www.centos.org/download/): ou directement télécharger l'ISO : [Direct Download](http://mirror.plusserver.com/centos/7.9.2009/isos/x86_64/CentOS-7-x86_64-Everything-2207-02.iso).
 
-5. Créer votre banque de données 
+5. Créer votre banque de données. 
 
 ![1](https://user-images.githubusercontent.com/71380301/218426647-7b099e0b-2ea1-4da2-913f-6dffeb753fcc.png)
 
@@ -47,7 +47,7 @@ Note : cette banque de données sera votre répertoire pour la création de vos 
 ![6](https://user-images.githubusercontent.com/71380301/218430230-24ab5da3-2697-41da-998a-f8a2cdb2376b.png)
 
 7. Rendez-vous sur l'onglet machine virtuelle de votre hyperviseur et démarrez la création d'une première machine.
-Note : cet étape est à répéter en fonction du nombre de machines que vous avez à installer
+Note : cet étape est à répéter en fonction du nombre de machines que vous avez à installer.
 
 ![1](https://user-images.githubusercontent.com/71380301/218435891-f0484790-291c-42cd-bf5e-f4aad00e11a4.png)
 
@@ -58,7 +58,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 ![7](https://user-images.githubusercontent.com/71380301/218435964-b51f70f3-83c5-49b7-b10c-78aa25860b40.png)
 ![8](https://user-images.githubusercontent.com/71380301/218436008-41cb775d-4fab-490e-8d14-3802fa416d7d.png)
 
-8. En raison de problèmes techniques liés à la virtualisation nestée (qui n'est jamais une bonne idée), les machines CentOS ne peuvent démarrer.
+8. En raison de problèmes techniques liés à la virtualisation nestée (qui n'est pas quelque chose de recommandé), les machines CentOS ne peuvent démarrer.
 
 ## Tâches techniques (L1) : 
 
